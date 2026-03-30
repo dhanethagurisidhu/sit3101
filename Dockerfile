@@ -1,7 +1,9 @@
+
+
 # parameters
-ARG REPO_NAME="eece5560-base"
-ARG DESCRIPTION="Base class repo for UML EECE 5560"
-ARG MAINTAINER="Paul Robinette (paul_robinette@uml.edu)"
+ARG REPO_NAME="sit3101"
+ARG DESCRIPTION="Guri Sidhu(gursharanpreetsinghsidhu38377@gmail.com)"
+ARG MAINTAINER="Paul Robinette (gursharanpreetsinghsidhu38377@gmail.com)"
 # pick an icon from: https://fontawesome.com/v4.7.0/icons/
 ARG ICON="cube"
 
@@ -16,8 +18,8 @@ ARG LAUNCHER=default
 # define base image
 FROM duckietown/${BASE_IMAGE}:${BASE_TAG} as BASE
 
-# recall all arguments
-ARG ARCH
+RUN apt-key adv --keyserver 'hkp://keyserver.ubuntu.com:80' --recv-key C1CF6E31E6BADE8868B172B4F42ED6FBAB17C654
+# recall all argumentsARG ARCH
 ARG DISTRO
 ARG REPO_NAME
 ARG DESCRIPTION
