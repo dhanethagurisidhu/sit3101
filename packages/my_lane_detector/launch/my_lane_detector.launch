@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<launch>
+    <arg name="veh" default="$(optenv VEHICLE_NAME reaper)" />
+    <arg name="image_topic" default="/$(arg veh)/camera_node/image/compressed" />
+    <arg name="show_windows" default="true" />
+
+    <node pkg="my_lane_detector"
+          type="my_lane_detector.py"
+          name="my_lane_detector"
+          output="screen">
+        <param name="vehicle_name" value="$(arg veh)" />
+        <param name="image_topic" value="$(arg image_topic)" />
+        <param name="show_windows" value="$(arg show_windows)" />
+    </node>
+</launch>
